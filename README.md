@@ -62,7 +62,7 @@ Computer Science student at York University interested in AI research, machine l
 - [Apache Kafka](https://github.com/karims7/mini-Kafka) - Learning how a distributed event-streaming system works by building a mini Kafka.
 - [Layer 2 VPN](https://github.com/karims7/Layer2VPN) - A virtual Layer 2 network using TAP devices and a UDP virtual switch.
 - [PyTorch from Scratch](https://github.com/karims7/PyTorch-from-Scratch) - A deep-learning framework with a custom tensor engine and CUDA operations.
-- [tiny Docker](https://github.com/karims7/Docker) - A minimal Docker that isolates processes using Linux namespaces, an overlayfs root, and cgroup v2 CPU/memory limits.
+- [tiny Docker](https://github.com/karims7/Docker) - A minimal Docker with Linux namespaces, overlayfs, and cgroups.
 - [LLM from Scratch](https://github.com/karims7/LLM-from-Scratch) (in the works) - Building a GPT-style language model from first principles.
 
 ## Publication
